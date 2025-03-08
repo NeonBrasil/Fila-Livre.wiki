@@ -3,3 +3,5 @@
 [Sobre o projeto](Home)
 
 [Canvas](Canvas)
+
+[Planejamento do projeto](Planejamento do Projeto)
