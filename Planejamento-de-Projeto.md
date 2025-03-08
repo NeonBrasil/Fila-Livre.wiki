@@ -1,7 +1,9 @@
-# Planejamento de Projeto
-   O planejamento de produto e a gestão do backlog são fundamentais para o sucesso de qualquer desenvolvimento de produto, pois garantem que os esforços da equipe estejam alinhados com as necessidades dos usuários e as metas do negócio. O planejamento de produto define a visão, as prioridades e os recursos necessários para criar uma solução eficaz, enquanto o backlog, uma lista organizada de tarefas e funcionalidades a serem implementadas, permite que a equipe se concentre no que realmente é importante e priorize as entregas. Um backlog bem gerido assegura que a equipe trabalhe de maneira eficiente, evitando desperdícios de tempo e recursos, e permite uma adaptação constante às mudanças do mercado ou feedbacks dos usuários, mantendo o produto relevante e competitivo.
+##  Planejamento de Projeto
 
-## 1.1	Histórias de usuário:
+O planejamento de produto e a gestão do backlog são fundamentais para o sucesso de qualquer desenvolvimento de produto, pois garantem que os esforços da equipe estejam alinhados com as necessidades dos usuários e as metas do negócio. O planejamento de produto define a visão, as prioridades e os recursos necessários para criar uma solução eficaz, enquanto o backlog, uma lista organizada de tarefas e funcionalidades a serem implementadas, permite que a equipe se concentre no que realmente é importante e priorize as entregas. Um backlog bem gerido assegura que a equipe trabalhe de maneira eficiente, evitando desperdícios de tempo e recursos, e permite uma adaptação constante às mudanças do mercado ou feedbacks dos usuários, mantendo o produto relevante e competitivo.
+
+
+###  1.1	Histórias de usuário:
 
 *  a) Como paciente, quero poder visualizar a listagem de hospitais/clinicas/postos de saúde filtrando pela minha localização, saúde, para poder escolher uma unidade mais próxima de mim.
 
@@ -13,7 +15,7 @@
 
 * e) como órgão público de saúde, quero poder verificar a segurança dos dados no sistema, levando em consideração a lei de segurança da informação e a LGPD, para que possa garantir a proteção dos direitos fundamentais de liberdade e de privacidade de cada indivíduo.
 
-## 1.2	Critérios de aceitação:
+###  1.2	Critérios de aceitação:
 
 * a)	Dado, que o paciente esta logado no Fila livre, quando ele insere o CEP da sua residência, então a lista de unidades será visível para o paciente baseada na sua geolocalização.
 * b)	Dado, que o paciente esteja visualizando a listagem de unidades próximas, quando ele escolher uma unidade especifica, então terá a quantidade aproximada de pacientes aguardando atendimento na unidade.  
@@ -22,6 +24,6 @@
 * d)	Dado, que o hospital tenha feito a configuração da aplicação, quando ele cadastrar as informações do hospital no sistema, então a unidade ficará visível aos pacientes da região.
 * e)	Dado, que o órgão publico tenha acesso aos dados do sistema, quando ele estiver logado, então poderá garantir que as leis de proteção de dados estejam sendo aplicadas/reforçadas devidamente.
 
-## Backlog de Produto
+### 1.3 Backlog de Produto:
 
 ![image](https://github.com/user-attachments/assets/0290d38a-c0f4-498a-bc9d-741b6d19a14d)
