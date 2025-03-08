@@ -5,4 +5,4 @@ O Fila Livre é um sistema inovador que utiliza dados em tempo real para indicar
 
 Este projeto visa melhorar a alocação de recursos na área da saúde, proporcionando um atendimento mais eficiente e baseado em dados.
 
-Você poderá acessar pela [Wiki](https://github.com/NeonBrasil/Fila-Livre/wiki) mais informações do projeto. Também poderá acessar algumas informações básicas no arquivo [Read.me](https://github.com/NeonBrasil/Fila-Livre).
+Você poderá acessar pela [Wiki](https://github.com/NeonBrasil/Fila-Livre/wiki) mais informações do projeto. Também poderá acessar algumas informações básicas no arquivo [README.md](https://github.com/NeonBrasil/Fila-Livre).
