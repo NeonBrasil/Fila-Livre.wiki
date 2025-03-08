@@ -7,3 +7,6 @@ Este projeto visa melhorar a alocação de recursos na área da saúde, proporci
 
 Você poderá acessar pela [Wiki](https://github.com/NeonBrasil/Fila-Livre/wiki) mais informações do projeto. Também poderá acessar algumas informações básicas no arquivo [README.md](https://github.com/NeonBrasil/Fila-Livre).
 
+***
+
+![Logo Fila Livre](https://github.com/user-attachments/assets/646e4492-f9c3-44e2-94c5-5b282a2d787f)
