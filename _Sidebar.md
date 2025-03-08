@@ -4,4 +4,4 @@
 
 [Canvas](Canvas)
 
-[Planejamento do projeto](Planejamento do Projeto)
+[Planejamento do projeto](https://github.com/NeonBrasil/Fila-Livre/wiki/Planejamento-de-Projeto)
