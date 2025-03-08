@@ -1,3 +1,8 @@
-Este Canvas foi criado para garantir que todos os aspectos essenciais do projeto sejam planejados de forma eficiente, permitindo uma gestão ágil e eficaz. Ele ajuda na tomada de decisões estratégicas e na mitigação de riscos, promovendo uma visão integrada do desenvolvimento.
+Bem-Vindo(a) a Wiki oficial do Fila Livre!
 
-![Slide1](https://github.com/user-attachments/assets/5a25e3e7-6d71-4247-9168-7accfd9d338c)
+## Sobre o Projeto
+O Fila Livre é um sistema inovador que utiliza dados em tempo real para indicar a melhor unidade de saúde para atendimento, reduzindo filas e otimizando a experiência dos pacientes. O objetivo principal é minimizar o tempo de espera e distribuir melhor os pacientes entre os hospitais participantes.
+
+Este projeto visa melhorar a alocação de recursos na área da saúde, proporcionando um atendimento mais eficiente e baseado em dados.
+
+Você poderá acessar pela [Wiki](https://github.com/NeonBrasil/Fila-Livre/wiki) mais informações do projeto. Também poderá acessar algumas informações básicas no arquivo [Read.me](https://github.com/NeonBrasil/Fila-Livre).
