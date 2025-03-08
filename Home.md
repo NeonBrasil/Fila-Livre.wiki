@@ -9,4 +9,4 @@ Você poderá acessar pela [Wiki](https://github.com/NeonBrasil/Fila-Livre/wiki)
 
 ***
 
-![Logo Fila Livre](https://github.com/user-attachments/assets/646e4492-f9c3-44e2-94c5-5b282a2d787f)
+![Blue Modern Hospital Instagram Post](https://github.com/user-attachments/assets/48d36111-1695-400e-958e-6650062a58f5)
