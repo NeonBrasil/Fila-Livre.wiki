@@ -5,11 +5,11 @@ O planejamento de produto e a gestão do backlog são fundamentais para o sucess
 
 ###  1.1	Histórias de usuário:
 
-*  a) Como paciente, quero poder visualizar a listagem de hospitais/clinicas/postos de saúde filtrando pela minha localização, saúde, para poder escolher uma unidade mais próxima de mim.
+*  a) Como paciente, quero poder visualizar a listagem de hospitais, clinicas e/ou postos de saúde, filtrando pela minha localização, saúde, para poder escolher uma unidade mais próxima de mim.
 
-* b) Como paciente, quero poder visualizar a quantidade de pessoas em um determinado hospital/clinica, para verificar a lotação e auxiliar na minha tomada de decisão para definir para qual unidade devo me encaminhar.
+* b) Como paciente, quero poder visualizar a quantidade de pessoas em um determinado hospital, clinica ou posto de saúde, para verificar a lotação e auxiliar na minha tomada de decisão para definir para qual unidade devo me encaminhar.
 
-* c) como paciente, quero visualizar o tempo de espera atual de uma determinada clínica/hospital/posto de saúde, para que eu possa decidir em qual unidade devo ir.
+* c) como paciente, quero visualizar o tempo de espera atual de uma determinada hospital, clinica ou posto de saúde, para que eu possa decidir em qual unidade devo ir.
 
 *  d) como hospital, quero poder cadastrar minha unidade de atendimento no sistema, para que os pacientes possam visualizar a lotação e o tempo de espera.
 
