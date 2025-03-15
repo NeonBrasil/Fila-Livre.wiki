@@ -11,9 +11,7 @@ O planejamento de produto e a gestão do backlog são fundamentais para o sucess
 
 * c) como paciente, quero visualizar o tempo de espera atual de uma determinada hospital, clinica ou posto de saúde, para que eu possa decidir em qual unidade devo ir.
 
-*  d) como hospital, quero poder cadastrar minha unidade de atendimento no sistema, para que os pacientes possam visualizar a lotação e o tempo de espera.
-
-* e) como órgão público de saúde, quero poder verificar a segurança dos dados no sistema, levando em consideração a lei de segurança da informação e a LGPD, para que possa garantir a proteção dos direitos fundamentais de liberdade e de privacidade de cada indivíduo.
+* d) como órgão público de saúde, quero poder verificar a segurança dos dados no sistema, levando em consideração a lei de segurança da informação e a LGPD, para que possa garantir a proteção dos direitos fundamentais de liberdade e de privacidade de cada indivíduo.
 
 ###  1.2	Critérios de aceitação:
 
