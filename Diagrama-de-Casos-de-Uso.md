@@ -1,0 +1,1 @@
+O diagrama de casos de uso representa as principais interações entre os usuários e o sistema Fila Livre. Ele ajuda a visualizar como os diferentes atores interagem com as funcionalidades da aplicação, facilitando o entendimento dos requisitos e a estrutura do sistema.
