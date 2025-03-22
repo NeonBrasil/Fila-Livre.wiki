@@ -7,3 +7,5 @@
 [Planejamento do projeto](https://github.com/NeonBrasil/Fila-Livre/wiki/Planejamento-de-Projeto)
 
 [Diagrama de Casos de Uso](https://github.com/NeonBrasil/Fila-Livre/wiki/Diagrama-de-Casos-de-Uso)
+
+[Especificação dos Casos de Uso](https://github.com/NeonBrasil/Fila-Livre/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-uso)
