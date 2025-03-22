@@ -11,3 +11,5 @@
 [Especificação dos Casos de Uso](https://github.com/NeonBrasil/Fila-Livre/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-uso)
 
 [Especificação das Regras de Negócio](https://github.com/NeonBrasil/Fila-Livre/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Neg%C3%B3cio)
+
+[Estimativa PUCS](https://github.com/NeonBrasil/Fila-Livre/wiki/Estimativa-de-PUCS)
