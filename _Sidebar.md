@@ -11,3 +11,6 @@
 
 
 [Planejamento de projeto](https://github.com/NeonBrasil/Fila-Livre/wiki/Planejamento-de-Projeto)
+
+
+[Plano GCS](https://github.com/NeonBrasil/Fila-Livre/wiki/Plano-GCS)
