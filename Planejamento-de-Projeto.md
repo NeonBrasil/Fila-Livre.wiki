@@ -26,6 +26,9 @@ O planejamento de produto e a gestão do backlog são fundamentais para o sucess
 
 ![image](https://github.com/user-attachments/assets/0290d38a-c0f4-498a-bc9d-741b6d19a14d)
 
+### Riscos (mitigação e contingencia)
+
+![Captura de tela 2025-04-05 093228](https://github.com/user-attachments/assets/c51f9ee9-006b-4d74-8c62-d57ed9d29fb5)
 
 ###	Cronograma do Projeto
 
