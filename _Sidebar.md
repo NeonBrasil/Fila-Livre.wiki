@@ -15,4 +15,4 @@
 [Requisitos Não Funcionais
 ](https://github.com/NeonBrasil/Fila-Livre/wiki/Requisitos-N%C3%A3o-Funcionais)
 
-[Estimativa PUCS](https://github.com/NeonBrasil/Fila-Livre/wiki/Estimativa-de-PUCS)
+[Planejamento de projeto](https://github.com/NeonBrasil/Fila-Livre/wiki/Planejamento-de-Projeto)
