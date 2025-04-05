@@ -7,7 +7,7 @@
 [Planejamento do projeto](https://github.com/NeonBrasil/Fila-Livre/wiki/Planejamento-de-Projeto)
 
 
-Modelagem
+[Modelagem](https://github.com/NeonBrasil/Fila-Livre/wiki/Modelagem)
 
 
 [Planejamento de projeto](https://github.com/NeonBrasil/Fila-Livre/wiki/Planejamento-de-Projeto)
