@@ -25,3 +25,13 @@ O planejamento de produto e a gestão do backlog são fundamentais para o sucess
 ### 1.3 Backlog de Produto:
 
 ![image](https://github.com/user-attachments/assets/0290d38a-c0f4-498a-bc9d-741b6d19a14d)
+
+
+###	Cronograma do Projeto
+
+![Captura de tela 2025-04-05 092536](https://github.com/user-attachments/assets/8bbbf089-cf9e-45e4-a3a9-5cd8374bd1b8)
+
+### Quadro Kanban
+
+![Captura de tela 2025-04-05 092555](https://github.com/user-attachments/assets/d88d2707-1570-4f6e-b971-fd0e204996e1)
+
