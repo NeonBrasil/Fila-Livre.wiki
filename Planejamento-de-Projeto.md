@@ -25,7 +25,7 @@ O planejamento de produto e a gestão do backlog são fundamentais para o sucess
 
 ## Backlog de Produto:
 
-![image](https://github.com/user-attachments/assets/0290d38a-c0f4-498a-bc9d-741b6d19a14d)
+<img width="504" alt="image" src="https://github.com/user-attachments/assets/3a369e86-0394-4cf7-94f4-48881661023b" />
 
 ## Estimativa PNA:
 
