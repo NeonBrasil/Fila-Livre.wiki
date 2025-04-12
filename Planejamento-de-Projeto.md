@@ -20,7 +20,7 @@ O planejamento de produto e a gestão do backlog são fundamentais para o sucess
 * c)	Dado, que o paciente esteja visualizando uma unidade especifica, quando tiver acesso aos detalhes de capacidade, então poderá visualizar o tempo de espera aproximado daquela unidade.
 
 * d)	Dado, que o hospital tenha feito a configuração da aplicação, quando ele cadastrar as informações do hospital no sistema, então a unidade ficará visível aos pacientes da região.
-* e)	Dado, que o órgão publico tenha acesso aos dados do sistema, quando ele estiver logado, então poderá garantir que as leis de proteção de dados estejam sendo aplicadas/reforçadas devidamente.
+
 ---
 
 ## Backlog de Produto:
