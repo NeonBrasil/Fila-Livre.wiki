@@ -13,8 +13,6 @@ O planejamento de produto e a gestão do backlog são fundamentais para o sucess
 
 * d) como hospital, quero poder cadastrar minha unidade de atendimento no sistema, para que os pacientes possam visualizar a lotação e o tempo de espera.
 
-e) Como órgão publico, quero acessar os dados do sistema, quando ele estiver logado, então poderá garantir que as leis de proteção de dados estejam sendo aplicadas/reforçadas devidamente.
-
 ##  Critérios de aceitação:
 
 * a)	Dado, que o paciente esta logado no Fila livre, quando ele insere o CEP da sua residência, então a lista de unidades será visível para o paciente baseada na sua geolocalização.
@@ -23,7 +21,6 @@ e) Como órgão publico, quero acessar os dados do sistema, quando ele estiver l
 
 * d)	Dado, que o hospital tenha feito a configuração da aplicação, quando ele cadastrar as informações do hospital no sistema, então a unidade ficará visível aos pacientes da região.
 
-e) Dado, que o órgão publico tenha acesso aos dados do sistema, quando ele estiver logado, então poderá garantir que as leis de proteção de dados estejam sendo aplicadas/reforçadas devidamente.
 ---
 
 ## Backlog de Produto:
