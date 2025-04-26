@@ -57,5 +57,5 @@ O planejamento de produto e a gestão do backlog são fundamentais para o sucess
 
 ## Quadro Kanban
 
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/5558ae06-1c4a-49ea-bd7a-091a24c7d2c5" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/311a2f8a-1743-40fb-997a-e4a3fb326f8f" />
 ***
